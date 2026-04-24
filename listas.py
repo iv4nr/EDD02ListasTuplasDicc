@@ -72,7 +72,9 @@ print("listaNum5Pares:", listaNum5Pares)
 # [indice de comienzo::]
 print("Rango listaNum3:",listaNum3[:2:])
 
-
+L0=[[1, 2, 3],['A', 'B', 'C']]
+# A partir de L0 Obtener L1[[1, 2, 3, 3, 2, 1], ['A', 'B', 'C', 'C', 'B', 'A']]
+L1 = [ L0[0] + L0[0][::-1], L0[1] + L0[1][::-1] ]
 
 
 
